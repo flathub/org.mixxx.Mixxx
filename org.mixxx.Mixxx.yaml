@@ -291,7 +291,7 @@ modules:
         url: https://github.com/xsco/libdjinterop/archive/refs/tags/0.24.3.tar.gz
         sha256: df41fe39bed9d16d27a3649d237b68edd2cdb6fc71a82cae5cd746d4e4ef6578
 
-  # Mixxx 2.5.2
+  # Mixxx
   - name: mixxx
     buildsystem: cmake-ninja
     config-opts:
@@ -308,6 +308,9 @@ modules:
         url: https://github.com/mixxxdj/mixxx.git
         tag: '2.5.6'
         commit: 3ebac449e7e5fe2a0186596657696e87ce8b0e56
+        x-checker-data:
+          type: git
+          tag-pattern: ^(\d+\.\d+\.\d+)$
       - type: patch
         path: patches/mixxx-appstream.patch
       - type: script
